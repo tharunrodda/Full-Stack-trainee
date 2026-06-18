@@ -1,0 +1,153 @@
+.a{
+    border: 2px solid;
+    height: 74px;
+    background-color: black;
+}
+.b{
+    border: 2px solid;
+    height:40px;
+    text-align: start;
+    background-color: #232f3e;
+}
+.fa-amazon{
+    font-size: 65px;
+    color: white;
+}
+.a1{
+    display: inline-block;
+    border: 2px solid;
+    height: 70px;
+    width: 150px;
+    vertical-align: top;
+    text-align: center;
+}
+.searchbar{
+    display: inline-block;
+    border: 2px solid white;
+    background-color: aliceblue;
+    height: 40px;
+    width: 700px;
+    margin-left: 17px;
+    border-radius: 5px;
+    margin-bottom: 6px;
+}
+.Accounts{
+    border: 2px solid;
+    height: 70px;
+    width: 150px;
+    display: inline-block;
+    margin-left: 20px;
+    text-align: center;
+}
+.Returns{
+    border: 2px solid;
+    height: 66px;
+    width: 135px;
+    display: inline-block;
+    margin-left: 35px;
+    text-align: center;
+}
+.cart{
+    border: 2px solid;
+    height: 65px;
+    width: 135px;
+    display: inline-block;
+    margin-left: 30px;
+    vertical-align: top;
+    text-align: center;
+}
+.fa-cart-arrow-down{
+    color: white;
+    font-size: 35px;
+    margin-top: 20px;
+}
+.b span{
+    color: white;
+    margin-left: 40px;
+    font-size: large;
+    vertical-align: middle;
+}
+.content{
+    border: 3px solid black;
+    height: 1000px;
+    text-align: center;
+    background-color:beige
+
+}
+.dragonkontent{
+    display: inline-block;
+    border: 0px solid black;
+    height: 300px;
+    width: 300px;
+    vertical-align: top;
+}
+.dragonimg{
+    border: 0px solid black;
+    height: 270px;
+    width: 270px;
+    display: inline-block;
+    vertical-align: bottom;
+}
+.dragonimg img{
+    height: 250px;
+    width: 250px;
+}
+
+
+.product-box{
+    border: 0px solid;
+    height: 400px;
+    width: 330px;
+    display: inline-block;
+    background-color: white;
+    border-radius: 12px;
+    margin-right: 40px;
+}
+.product-box img{
+    height: 150px;
+    width: 120px;
+    margin: 10px;
+}
+.product-card{
+    display: inline-block;
+    border: 0px solid;
+    height: 400px;
+    width: 330px;
+    background-color: white;
+    border-radius: 12px;
+    margin-right: 20px;
+}
+.product-card img{
+    height: 150px;
+    width: 120px;
+    margin: 10px;
+}
+.product-items{
+    border: 0px solid;
+    height: 400px;
+    width: 330px;
+    display: inline-block;
+    background-color: white;
+    border-radius: 12px;
+    margin-left: 20px;
+}
+.product-items img{
+    height: 150px;
+    width: 120px;
+    margin: 10px;
+}
+.product-recent{
+    border: 0px solid;
+    height: 400px;
+    width: 330px;
+    display: inline-block;
+    background-color: white;
+    border-radius: 12px;
+    margin-left: 40px;
+}
+.product-recent img{
+    height: 150px;
+    width: 120px;
+    margin: 10px;
+}
+
